@@ -3,11 +3,11 @@ HintsHighlight Module
 
 **HintsHighlight** is a module for AGS ([Advanture Game Studio](http://www.adventuregamestudio.co.uk/)) engine. 
 
-This module adds an overlay which highlights all the visible and clickable objects, hotspots and charactes.
+This module adds an overlay which highlights all the visible and clickable objects, hotspots and characters.
 
 After adding this module to a game, players can use this features when they wish to avoid "pixel hunting" and need a hint to progress with the game.
 
-**Note:** this module is compatiable with AGS 3.5 and above. For older version compatiable with older AGS version, see `before-ags3.5` tag.
+**Note:** this module is compatible with AGS 3.5 and above. For older version compatible with older AGS version, see `before-ags3.5` tag.
 
 ### Example
 <img src="screenshots/demo.gif" width="635px" height="371px" />
@@ -30,17 +30,17 @@ Hints will not be displayed for disabled hotspots, non clickable characters, non
 There are several configurable options that can be tweaked in the top of module's `asc` file.
 
 #### MAX_ROOM_HOTSPOSTS_SUPPORTED
-The the highest ID of a hotspot in the room. This is required because a 
+The highest ID of a hotspot in the room. This is required because a 
 static allocation for data in this module.
 To disable hints on hotspots, set this to 0.
 
 #### MAX_CHARACTERS_SUPPORTED
-The the highest ID of a character in the game. This is required because a 
+The highest ID of a character in the game. This is required because a 
 static allocation for data in this module.
-To disable hints on charaters, set this to 0.
+To disable hints on characters, set this to 0.
 
 #### MAX_ROOM_OBJECTS_SUPPORTED
-The the highest ID of an object. This is required because a 
+The highest ID of an object. This is required because a 
 static allocation for data in this module.
 To disable hints on objects, set this to 0.
 
@@ -68,7 +68,7 @@ Padding to add around objects/hotspots/characters in pixels.
 
 #### BORDER_COLOR
 The color of the highlight shape. <br>
-The default is `Game.GetColorFromRGB(Random(255), Random(255), Random(255))` which randimizes the color of each highlight.
+The default is `Game.GetColorFromRGB(Random(255), Random(255), Random(255))` which randomizes the color of each highlight.
 
 #### SPRITE_SLOT
 If HINT_SHAPE_TO_USE is eHintSprite, indicates the slot number of the sprite in the sprite manager.
@@ -78,7 +78,7 @@ The sprite is allowed to have alpha channel which will be taken into account whe
 To prevent highlights that are too small, it is possible to define minimal
 size. If the shape is smaller that that size, it's size will be increased.
 For circles, size represents the diameter of the circle in pixels.
-For rectangles, each of the edges will be increased seperatly and size represnts the length of the edges in pixels.
+For rectangles, each of the edges will be increased separately and size represents the length of the edges in pixels.
 
 #### USE_CUSTOM_HANDLING
 If this parameter set to `true`, the user of the module is responsible for
